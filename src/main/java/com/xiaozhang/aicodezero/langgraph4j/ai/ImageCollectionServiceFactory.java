@@ -1,5 +1,6 @@
 package com.xiaozhang.aicodezero.langgraph4j.ai;
 
+
 import com.xiaozhang.aicodezero.langgraph4j.tools.ImageSearchTool;
 import com.xiaozhang.aicodezero.langgraph4j.tools.LogoGeneratorTool;
 import com.xiaozhang.aicodezero.langgraph4j.tools.MermaidDiagramTool;
@@ -18,7 +19,7 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class ImageCollectionServiceFactory {
 
-    @Resource
+    @Resource(name = "openAiChatModel")
     private ChatModel chatModel;
 
     @Resource
