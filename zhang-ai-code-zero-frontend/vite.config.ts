@@ -16,6 +16,7 @@ export default defineConfig({
     proxy: {
       '/api': {
         target: 'http://localhost:8123',
+        //单体项目8123
         changeOrigin: true,
         secure: false,
       },
